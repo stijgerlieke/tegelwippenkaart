@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kaart – NK Tegelwippen</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="index.html"><img src="img/logo-roze.webp" alt="NK Tegelwippen, naar de startpagina"></a><nav aria-label="Hoofdmenu"><a href="kaart.html" aria-current="page">Kaart</a><a href="viewer.html">Viewer</a><a href="uitleg.html">Uitleg</a></nav></div></header>
+<div class="app"><aside class="paneel" aria-label="Filters">
+<form role="search" id="zoek"><label for="adres" class="sr">Zoek adres</label><input id="adres" type="search" placeholder="Zoek je straat, bijv. Coolsingel 40"></form>
+<h2>Wat wil je terug?</h2>
+<label><input type="checkbox" name="doel" value="planten"> Planten</label><label><input type="checkbox" name="doel" value="gras"> Gras</label>
+<label><input type="checkbox" name="doel" value="drainage"> Drainagetegels</label><label><input type="checkbox" name="doel" value="bankje"> Bankje</label>
+<h2>Toegankelijkheid</h2><label><input type="checkbox" id="rolstoel"> Rolstoeldoorgang blijft minimaal 150 cm</label>
+<h2>Probleem in de buurt</h2><label for="hitte">Minimaal hittestress: <output id="hitteO">1</output></label><input id="hitte" type="range" min="1" max="5" value="1" style="width:100%">
+<label for="water">Minimaal wateroverlast: <output id="waterO">1</output></label><input id="water" type="range" min="1" max="5" value="1" style="width:100%">
+<p class="melding"><span id="aantal"></span> Voorbeeldlocaties, geen echte data.</p><div class="lijst" id="lijst"></div></aside><div id="kaart" role="application" aria-label="Kaart van Rotterdam"></div></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="data/locaties.js"></script><script src="js/kaart.js"></script></body></html>
