@@ -1,5 +1,5 @@
 @font-face{font-family:"DIN Next";src:url("../fonts/DINNextLTPro-BlackItalic.otf") format("opentype");font-weight:900;font-style:italic;font-display:swap}
-:root{--roze:#ef4f7b;--roze-d:#b8274f;--roze-l:#fde6ed;--zwart:#000;--tekst:#161616;--grijs:#555;--lijn:#e6e6e6;--kop:"DIN Next","Arial Black",Impact,sans-serif;--font:system-ui,"Segoe UI",Arial,sans-serif}
+:root{--roze:#d96f8b;--roze-d:#9f405c;--roze-l:#f8e9ed;--zwart:#000;--tekst:#161616;--grijs:#555;--lijn:#e6e6e6;--kop:"DIN Next","Arial Black",Impact,sans-serif;--font:system-ui,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}body{margin:0;font:17px/1.6 var(--font);color:var(--tekst);background:#fff}
 h1,h2,h3{font-family:var(--kop);font-weight:900;font-style:italic;text-transform:uppercase;line-height:.98;letter-spacing:.01em;margin:0 0 .4em}
 h1{font-size:clamp(2.8rem,9vw,6rem);color:var(--roze);text-shadow:.045em .045em 0 #000}h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.5rem}
@@ -28,3 +28,15 @@ footer{background:#000;color:#ddd;padding:32px 0;font-size:.9rem}footer a{color:
 #podium{position:relative;background:#111;overflow:hidden}#podium video,#podium canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#podium canvas{touch-action:none}
 @media(max-width:800px){.hero,.band{grid-template-columns:1fr}.teller .wrap{grid-template-columns:1fr}.teller small{grid-column:auto}.teller img{display:none}.app{grid-template-columns:1fr;height:auto}#kaart,#podium{height:60vh}nav a{margin-left:12px}.bij{width:70px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.paneel fieldset{margin:16px 0;padding:10px 12px;border:2px solid #000}
+.paneel fieldset legend{padding:0 6px;font-weight:700}
+.paneel fieldset label{padding:3px 0}
+.paneel input[type=date],.paneel select{width:100%;padding:8px;border:2px solid #000;font:inherit;background:#fff}
+.kaart-legenda{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0;font-size:.78rem}
+.kaart-legenda span{display:flex;align-items:center;gap:5px}
+.kaart-legenda i{width:14px;height:14px;border:1px solid #333;border-radius:50%;flex:none}
+.kaart-legenda .hoog{background:#c9485b}.kaart-legenda .midden{background:#e5bf51}.kaart-legenda .laag{background:#64a865}
+.plan{margin-top:16px;padding:12px;background:var(--roze-l);border:2px solid #000}
+.plan h2{margin-top:0}
+.plan #plantplan{white-space:pre-line}
+.plan p:last-child{margin-bottom:0}

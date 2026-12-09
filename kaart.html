@@ -1,12 +1,22 @@
-<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kaart – NK Tegelwippen</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head><body>
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#d96f8b"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/webp" href="./img/bij.webp?v=3"><link rel="shortcut icon" type="image/webp" href="./img/bij.webp?v=3"><link rel="apple-touch-icon" href="./icon-192.png"><title>Kaart – NK Tegelwippen</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head><body>
 <header class="nav"><div class="wrap"><a class="logo" href="index.html"><img src="img/logo-roze.webp" alt="NK Tegelwippen, naar de startpagina"></a><nav aria-label="Hoofdmenu"><a href="kaart.html" aria-current="page">Kaart</a><a href="viewer.html">Viewer</a><a href="uitleg.html">Uitleg</a></nav></div></header>
 <div class="app"><aside class="paneel" aria-label="Filters">
-<form role="search" id="zoek"><label for="adres" class="sr">Zoek adres</label><input id="adres" type="search" placeholder="Zoek je straat, bijv. Coolsingel 40"></form>
-<h2>Wat wil je terug?</h2>
-<label><input type="checkbox" name="doel" value="planten"> Planten</label><label><input type="checkbox" name="doel" value="gras"> Gras</label>
-<label><input type="checkbox" name="doel" value="drainage"> Drainagetegels</label><label><input type="checkbox" name="doel" value="bankje"> Bankje</label>
+<form role="search" id="zoek"><label for="adres" class="sr">Zoek adres</label><input id="adres" type="search" list="adres-suggesties" autocomplete="off" placeholder="Zoek je straat, bijv. Coolsingel 40"><datalist id="adres-suggesties"></datalist><p class="sr" id="adres-status" role="status" aria-live="polite"></p></form>
+<fieldset><legend>Wat wil je aanleggen?</legend>
+<label><input type="radio" name="doel" value="groen" checked> Groen</label>
+<label><input type="radio" name="doel" value="drainage"> Drainage</label>
+</fieldset>
+<fieldset id="groen-keuze"><legend>Soort groen</legend>
+<label><input type="checkbox" name="groen" value="planten" checked> Planten</label>
+<label><input type="checkbox" name="groen" value="gras" checked> Gras</label>
+</fieldset>
 <h2>Toegankelijkheid</h2><label><input type="checkbox" id="rolstoel"> Rolstoeldoorgang blijft minimaal 150 cm</label>
 <h2>Probleem in de buurt</h2><label for="hitte">Minimaal hittestress: <output id="hitteO">1</output></label><input id="hitte" type="range" min="1" max="5" value="1" style="width:100%">
 <label for="water">Minimaal wateroverlast: <output id="waterO">1</output></label><input id="water" type="range" min="1" max="5" value="1" style="width:100%">
-<p class="melding"><span id="aantal"></span> Voorbeeldlocaties, geen echte data.</p><div class="lijst" id="lijst"></div></aside><div id="kaart" role="application" aria-label="Kaart van Rotterdam"></div></div>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="data/locaties.js"></script><script src="js/kaart.js"></script></body></html>
+<h2>Wanneer wil je aan de slag?</h2><label for="plantdatum">Gewenste datum</label><input id="plantdatum" type="date">
+<label for="zon">Hoeveel zon krijgt de plek?</label><select id="zon"><option value="onbekend">Weet ik nog niet</option><option value="zon">Veel zon</option><option value="halfschaduw">Halfschaduw</option><option value="schaduw">Schaduw</option></select>
+<h2>Aandachtsgebieden</h2><div class="kaart-legenda" aria-label="Rood: veel aandacht, geel: gemiddeld, groen: weinig aandacht"><span><i class="hoog"></i>Veel</span><span><i class="midden"></i>Gemiddeld</span><span><i class="laag"></i>Weinig</span></div>
+<p class="melding"><span id="aantal" role="status"></span> Indicatieve voorbeeldzones; echte gebiedsdata volgen.</p><div class="lijst" id="lijst"></div>
+<section class="plan" aria-live="polite"><h2>Jouw eerste plan</h2><p id="plantplan">Kies een zone op de kaart of in de lijst om een passend advies te zien.</p></section>
+</aside><div id="kaart" role="application" aria-label="Kaart van Rotterdam met indicatieve aandachtsgebieden"></div></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="data/locaties.js"></script><script src="js/kaart.js"></script><script src="js/pwa.js"></script></body></html>

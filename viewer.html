@@ -1,10 +1,10 @@
-<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Viewer – NK Tegelwippen</title><link rel="stylesheet" href="css/style.css"></head><body>
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#d96f8b"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/webp" href="./img/bij.webp?v=3"><link rel="shortcut icon" type="image/webp" href="./img/bij.webp?v=3"><link rel="apple-touch-icon" href="./icon-192.png"><title>Viewer – NK Tegelwippen</title><link rel="stylesheet" href="css/style.css"></head><body>
 <header class="nav"><div class="wrap"><a class="logo" href="index.html"><img src="img/logo-roze.webp" alt="NK Tegelwippen, naar de startpagina"></a><nav aria-label="Hoofdmenu"><a href="kaart.html">Kaart</a><a href="viewer.html" aria-current="page">Viewer</a><a href="uitleg.html">Uitleg</a></nav></div></header>
 <div class="app"><aside class="paneel"><h2>Kies wat je terug wilt</h2>
 <label><input type="radio" name="soort" value="gras" checked> Gras</label><label><input type="radio" name="soort" value="planten"> Planten</label>
-<label><input type="radio" name="soort" value="drainage"> Drainagetegels</label><label><input type="radio" name="soort" value="bankje"> Bankje</label>
+<label><input type="radio" name="soort" value="drainage"> Drainagetegels</label>
 <h2>Plek aanwijzen</h2><p>Start de camera of kies een foto, en sleep de vier hoeken naar de tegels.</p>
 <button class="knop" id="start">Start camera</button> <label class="knop licht" style="display:inline-block;margin-top:8px">Kies foto<input id="foto" type="file" accept="image/*" hidden></label>
 <p><button class="knop licht" id="opslaan">Sla beeld op</button></p><p class="melding" id="status">Dit is een impressie, geen meting.</p></aside>
 <div id="podium"><video id="video" playsinline muted></video><canvas id="doek"></canvas></div></div>
-<script src="js/viewer.js"></script></body></html>
+<script src="js/viewer.js"></script><script src="js/pwa.js"></script></body></html>
